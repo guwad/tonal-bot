@@ -29,8 +29,8 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="assets/screenshot-player-fx.png" alt="Tonal stackable real-time audio effects" width="100%" />
-      <p align="center"><sub>Stackable real-time audio effects (Bass Boost, Nightcore, Lo-fi, 8D, Speed, Pitch &amp; more)</sub></p>
+      <img src="assets/screenshot-trivia.png" alt="Tonal multiplayer Guess the Song trivia in voice chat" width="100%" />
+      <p align="center"><sub>Multiplayer Guess the Song trivia in voice chat with Heardle-style clips &amp; live scoreboard</sub></p>
     </td>
     <td width="50%">
       <img src="assets/screenshot-profile.png" alt="Tonal custom music profiles with favorite artists, albums, and profile song" width="100%" />
