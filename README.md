@@ -102,8 +102,11 @@ Browse all 55+ commands at [tonalbot.xyz/commands](https://tonalbot.xyz/commands
 - [Getting Started Guide](https://tonalbot.xyz/guide)
 - [Spotify Discord Bot](https://tonalbot.xyz/spotify-discord-bot)
 - [Discord Radio Bot](https://tonalbot.xyz/discord-radio-bot)
+- [Discord Music Activity & Web Player](https://tonalbot.xyz/discord-music-activity)
+- [Discord Music Trivia & Guess the Song Bot](https://tonalbot.xyz/discord-music-trivia-bot)
 - [Rythm & Groovy Alternative](https://tonalbot.xyz/rythm-and-groovy-alternative)
 - [Jockie Music Alternative](https://tonalbot.xyz/jockie-music-alternative)
+- [Hydra & FredBoat Alternative](https://tonalbot.xyz/hydra-and-fredboat-alternative)
 - [Tonal Premium](https://tonalbot.xyz/premium)
 - [Live Status Page](https://tonalbot.xyz/status)
 
